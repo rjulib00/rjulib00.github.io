@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="../CSS/capitulos.css">
+	<title>Capitulo 3</title>
+
+</head>
+
+<body>
+	<div class="contenedor">
+		<div class="superior">
+			<div class="logo">
+				<a href="../index.html">
+					<img src="../IMG/logo.avif" />
+				</a>
+			</div>
+			<div class="opciones">
+				<input type="checkbox" id="menu">
+				<label for="menu">☰</label>
+
+				<div class="enlaces">
+					<div id="opcion2"><a href="Video.html">Video</a></div>
+					<div id="opcion3"><a href="Practicas.html">Practicas</a></div>
+					<div id="opcion4"><a href="Herramientas.html">Herramientas</a></div>
+				</div>
+			</div>
+		</div>
+		<div class="inferior">
+			<div class="marcador">
+				<div id="ancla1"><a href="#parte1">Tipo imágenes</a></div>
+				<div id="ancla2"><a href="#parte2">Licencias e IP</a></div>
+				<div id="ancla3"><a href="#parte3">Formatos imagen</a></div>
+				<div id="ancla4"><a href="#parte4">Resolución y color</a></div>
+				<div id="ancla5"><a href="#parte5">Tamaño y compresión</a></div>
+				<div id="ancla6"><a href="#parte6">Edición y conversión</a></div>
+				<div id="ancla7"><a href="#parte7">Optimización</a></div>
+				<div id="ancla8"><a href="#parte8">Recursos</a></div>
+				<div id="ancla9"><a href="#parte9">Formatos audio</a></div>
+				<div id="ancla10"><a href="#parte10">Vídeo</a></div>
+				<div id="ancla11"><a href="#parte11">Recursos: audio y vídeo</a></div>
+				<div id="ancla12"><a href="#parte12">Animaciones</a></div>
+				<div id="ancla13"><a href="#parte13">PDF extends</a></div>
+			</div>
+			<div class="texto" id="texto">
+				<h1 id="parte1">Capitulo 3 - Animaciones, video y sonido</h1>
+				<audio id="musica" controls="controls" autoplay loop>
+					<source src="../MUSICA/french 79 - Quartz.mp3" type="audio/mpeg">
+				</audio>
+
+				<h1 id="parte0">1. Tipos de imágenes en la web</h1>
+<p>Las imágenes son un recurso fundamental en el diseño web, ya que aportan valor visual, informativo y emocional a los contenidos. En la web se utilizan principalmente dos grandes tipos de imágenes: de mapa de bits y vectoriales.</p>
+<p>imágenes de mapa de bits</p>
+<p>También llamadas imágenes rasterizadas, imágenes matriciales o bitmap están forma- das por píxeles y cada píxeles tiene un color determinado. Son ideales para fotografías y composiciones complejas. Ventajas:</p>
+<p>Gran compatibilidad con navegadores.</p>
+<p>Adecuadas para imágenes complejas y fotografías.</p>
+<p>Limitaciones:</p>
+<p>Pierden calidad al escalar.</p>
+<p>El peso puede ser elevado en alta resolución.</p>
+<p>imágenes vectoriales</p>
+<p>Las imágenes vectoriales se basan en fórmulas matemáticas para definir líneas, formas y colores. Son ideales para logotipos, iconos y gráficos escalables. Ventajas:</p>
+<p>Escalabilidad perfecta sin pérdida de calidad.</p>
+<p>Peso reducido para gráficos simples.</p>
+<p>Se pueden modificar y animar fácilmente.</p>
+<p>Limitaciones:</p>
+<p>No son adecuados para fotografías o imágenes muy detalladas.</p>
+<p>Compatibilidad con animaciones avanzadas puede variar según el navegador.</p>
+<p>En la siguiente figura puedes observar la diferencia que existe al ampliar un trozo de una imagen de mapa de bits (en la parte izquierda de la imagen) y al ampliar un trozo de una imagen vectorial (en la parte derecha de la imagen). Puedes comprobar que en el primer caso los bordes de las figuras se deforman (se ven como si fueran los dientes de una sierra), mientras en el segundo caso los bordes están formados por líneas y se siguen viendo perfectamente.</p>
+<p>Figura 1: Ejemplo visual de imágenes ráster y vectoriales en la web</p>
+<h1 id="parte2">2. Derechos de la propiedad intelectual. Licencias. Ley de la propiedad intelectual. Derechos de autor.</h1>
+<p>Al utilizar recursos multimedia (imágenes, audio, vídeo) en nuestros proyectos web, es fundamental entender y respetar los derechos de propiedad intelectual. Ignorar estas normativas puede acarrear consecuencias legales y éticas.</p>
+<p>Derechos de autor (Copyright)</p>
+<p>Los derechos de autor son un conjunto de normas que protegen las obras originales (literarias, artísticas, musicales, etc.) desde el momento de su creación. El autor tiene el derecho exclusivo de decidir cómo se utiliza, distribuye y modifica su obra.</p>
+<p>Protección automática: No es necesario registrar una obra para que esté prote- gida. La protección nace con la creación.</p>
+<p>Regla general: Si no se indica lo contrario, una obra tiene ”todos los derechos reservados” y no se puede usar sin permiso explícito del autor.</p>
+<p>Ley de Propiedad Intelectual</p>
+<p>En España, el Real Decreto Legislativo 1/1996 es la principal ley que regula la propiedad intelectual. Esta ley establece los derechos morales y patrimoniales de los autores, así como las excepciones y límites a dichos derechos (por ejemplo, para fines educativos o de investigación, bajo ciertas condiciones).</p>
+<p>Licencias de uso</p>
+<p>Una licencia es un permiso que el autor concede a terceros para utilizar su obra bajo unas condiciones específicas. Las licencias son la herramienta clave para saber qué podemos y qué no podemos hacer con un recurso.</p>
+<p>Tipos de licencias comunes</p>
+<p>Todos los derechos reservados (Copyright ©): Es la más restrictiva. Requiere permiso explícito y, a menudo, un pago para cualquier uso.</p>
+<p>Dominio Público: Las obras en dominio público no tienen restricciones de derechos de autor. Pueden ser utilizadas, modificadas y distribuidas libremente. Una obra entra en dominio público cuando expiran los derechos (por ejemplo, 70 años tras la muerte del autor en España) o si el autor la cede voluntariamente.</p>
+<p>Creative Commons (CC): Es un sistema de licencias flexibles que permite a los autores compartir sus obras de forma sencilla, especificando qué usos permiten. Se basan en cuatro condiciones combinables:</p>
+<p>BY (Atribución): Siempre hay que reconocer la autoría.</p>
+<p>NC (No Comercial): No se puede utilizar la obra con fines comerciales.</p>
+<p>ND (No Derivadas): La obra no se puede modificar.</p>
+<p>SA (Compartir Igual): Las obras derivadas deben compartirse con la misma licencia.</p>
+<p>Figura 2: Iconos de las licencias Creative Commons y sus significados.</p>
+<p>Buenas prácticas y bancos de recursos</p>
+<p>Asume que todo tiene copyright: A menos que encuentres una licencia que indique lo contrario, no uses el recurso.</p>
+<p>Atribuye siempre: Incluso si la licencia no lo exige, es una buena práctica profe- sional reconocer al autor.</p>
+<p>Utiliza bancos de recursos con licencias claras:</p>
+<p>imágenes: Unsplash, Pexels, Pixabay (suelen tener licencias muy permisivas).</p>
+<p>Iconos: Flaticon, Font Awesome.</p>
+<p>Audio: Freesound, Jamendo.</p>
+<p>General: Wikimedia Commons.</p>
+<h1 id="parte3">3. Formatos de imagen</h1>
+<p>Cada tipo de imagen (mapa de bits o vectorial) tiene asociados diferentes formatos de archivo, cada uno con sus propias características, ventajas y casos de uso. Conocerlos es esencial para poder elegir el más adecuado en cada situación.</p>
+<p>Formatos de mapa de bits</p>
+<p>JPEG (Joint Photographic Experts Group): Es el formato estándar para fotografías en la web. Utiliza compresión con pérdida, lo que permite reducir signi- ficativamente el tamaño del archivo a costa de una pequeña pérdida de calidad. No soporta transparencias.</p>
+<p>PNG (Portable Network Graphics): Ideal para logotipos, iconos y gráficos que requieren transparencias. Utiliza compresión sin pérdida, por lo que la calidad de la imagen es perfecta, pero los archivos pueden ser más pesados que los JPEG, especialmente en fotografías. Soporta canal alfa (transparencia de 24 bits).</p>
+<p>GIF (Graphics Interchange Format): Conocido por su capacidad para crear animaciones simples. Está limitado a una paleta de 256 colores y solo soporta trans- parencia binaria (un píxeles es o totalmente transparente o totalmente opaco). Ha sido reemplazado en gran medida por PNG para imágenes estáticas y por formatos de vídeo para animaciones complejas.</p>
+<p>WebP: Un formato moderno desarrollado por Google que ofrece compresión con y sin pérdida, soporte para transparencias y animaciones. Generalmente, consigue archivos más pequeños que JPEG y PNG con una calidad comparable. Su compa- tibilidad es muy alta en navegadores actuales.</p>
+<p>AVIF (AV1 Image File Format): Es el formato más reciente y ofrece una com- presión aún mayor que WebP. Es ideal para obtener la máxima optimización, aunque su compatibilidad, aunque creciente, todavía no es tan universal como la de WebP o JPEG.</p>
+<p>Formatos vectoriales</p>
+<p>SVG (Scalable Vector Graphics): Es el formato estándar para gráficos vecto- riales en la web. Al estar basado en XML, los archivos SVG son documentos de texto que pueden ser indexados, comprimidos y modificados con código (CSS y JavaScript). Son la mejor opción para logotipos, iconos e ilustraciones que deben adaptarse a cualquier tamaño de pantalla.</p>
+<h1 id="parte4">4. Resolución, tamaño, profundidad de color</h1>
+<p>Comprender los conceptos de resolución, tamaño y profundidad de color es crucial para gestionar y optimizar imágenes de manera efectiva para la web. Estos tres factores están directamente relacionados con la calidad visual y el peso del archivo.</p>
+<p>Resolución de imagen</p>
+<p>La resolución de una imagen digital se refiere a la densidad de píxeles que contiene. Se mide comúnmente en píxeles por pulgada (PPI, del inglés Pixels Per Inch).</p>
+<p>Para la web: El estándar histórico ha sido de 72 o 96 PPI. Sin embargo, en el contexto web moderno, esta medida es menos relevante. Lo que realmente importa son las dimensiones en píxeles de la imagen (por ejemplo, 800x600 píxeles). Un navegador mostrará una imagen de 800x600 píxeles ocupando ese espacio, indepen- dientemente de su valor PPI.</p>
+<p>Para impresión: La resolución es crítica. El estándar para una impresión de alta calidad es de 300 PPI. Una imagen con baja resolución se verá pixelada y de mala calidad al ser impresa.</p>
+<p>Tamaño de imagen</p>
+<p>El término ”tamaño”puede referirse a dos cosas diferentes:</p>
+<p>Dimensiones (Tamaño en píxeles): Es el número de píxeles de ancho por el número de píxeles de alto que tiene una imagen (ej: 1920x1080 píxeles). Este es el factor más importante para determinar cómo se verá la imagen en una pantalla.</p>
+<p>Peso (Tamaño del archivo): Es el espacio que ocupa la imagen en el disco, medido en Kilobytes (KB) o Megabytes (MB). El peso depende de las dimensiones, la profundidad de color y el nivel de compresión aplicado. Para la web, es vital que el peso sea lo más bajo posible para acelerar los tiempos de carga.</p>
+<p>Profundidad de color</p>
+<p>La profundidad de color (o bits por píxeles, bpp) indica la cantidad de colores que una imagen puede contener. Se mide en bits. A mayor profundidad de color, más rica será la paleta de colores, pero también mayor será el peso del archivo.</p>
+<p>1 bit: 2 colores (blanco y negro).</p>
+<p>8 bits: 256 colores. Es la profundidad típica de los archivos GIF.</p>
+<p>24 bits (Color verdadero): Aproximadamente 16.7 millones de colores. Es el estándar para los archivos JPG y la mayoría de imágenes de alta calidad.</p>
+<p>32 bits: 16.7 millones de colores más un canal alfa de 8 bits para la transparencia. Es la profundidad que utilizan los archivos PNG con transparencia.</p>
+<p>En resumen, para la web buscaremos un equilibrio: usar las dimensiones justas para el espacio que ocupará la imagen, una profundidad de color adecuada al contenido y aplicar la máxima compresión posible sin degradar la calidad visual.</p>
+<h1 id="parte5">5. Tamaño y compresión de imágenes</h1>
+<p>El tamaño del archivo (peso) de una imagen es uno de los factores más críticos para el rendimiento de un sitio web. imágenes pesadas ralentizan la carga de la página, empeoran la experiencia del usuario y consumen más datos. La compresión es el proceso de reducir este peso, idealmente sin una pérdida de calidad perceptible.</p>
+<p>Tipos de compresión</p>
+<p>Existen dos métodos principales para comprimir una imagen:</p>
+<p>Compresión sin pérdida (Lossless)</p>
+<p>Este método reduce el tamaño del archivo sin eliminar ninguna información de la imagen original. Al descomprimir la imagen, se reconstruye de forma idéntica a la original, bit por bit. Es como comprimir un conjunto de archivos en un .zip.</p>
+<p>Ventajas: Mantiene la calidad original intacta.</p>
+<p>Desventajas: La reducción de tamaño es limitada.</p>
+<p>Formatos que la usan: PNG, GIF, y el modo sin pérdida de WebP.</p>
+<p>Es la opción ideal para gráficos con bordes definidos, texto o colores planos, como logotipos e iconos, donde cualquier artefacto de compresión sería muy visible.</p>
+<p>Compresión con pérdida (Lossy)</p>
+<p>Este método elimina de forma selectiva e inteligente parte de la información de la ima- gen, especialmente datos que el ojo humano apenas percibe. Esto permite una reducción de tamaño mucho más drástica.</p>
+<p>Ventajas: Reducción de tamaño muy significativa.</p>
+<p>Desventajas: La calidad de la imagen se degrada. Esta pérdida es irreversible.</p>
+<p>Formatos que la usan: JPEG, WebP, AVIF.</p>
+<p>La clave de la compresión con pérdida es que el nivel de calidad es ajustable. Un valor de calidad del 100 % produce un archivo grande, mientras que un valor bajo (ej. 20 %) produce un archivo muy pequeño pero con una calidad visual muy pobre. El objetivo es encontrar el punto de equilibrio donde la reducción de tamaño es máxima y la pérdida de calidad es mínima.</p>
+<p>Estrategia de compresión</p>
+<p>Para fotografías: Usa siempre JPEG o WebP con compresión con pérdida. Un nivel de calidad entre 75 y 85 suele ser un excelente punto de partida.</p>
+<p>Para logotipos, iconos y gráficos con transparencia: Usa PNG o SVG. Si usas PNG, puedes utilizar herramientas de optimización que reducen la paleta de colores sin pérdida visible.</p>
+<p>Automatiza: Utiliza herramientas y plugins que compriman automáticamente las imágenes al subirlas a tu sitio web o durante el proceso de desarrollo.</p>
+<p>Figura 3: Comparativa de una imagen JPEG con diferentes niveles de compresión.</p>
+<h1 id="parte6">6. Software de edición y conversión</h1>
+<p>Para trabajar con los distintos formatos de imagen, se utilizan programas de edición que permiten crear, modificar y, lo más importante, convertir imágenes entre diferentes formatos.</p>
+<p>Herramientas de edición principales</p>
+<p>Para mapa de bits: Adobe Photoshop, GIMP, Krita.</p>
+<p>Para vectoriales: Adobe Illustrator, Inkscape, Figma.</p>
+<p>El proceso de conversión: Importar y Exportar</p>
+<p>La conversión es el flujo de trabajo que seguimos para transformar una imagen de un formato a otro. Generalmente, implica importar un archivo a un programa de edición y luego exportarlo en el formato deseado.</p>
+<p>Importar</p>
+<p>Importar es simplemente el acto de abrir un archivo en el software de edición. Los programas modernos pueden abrir (importar) una gran variedad de formatos de imagen (JPG, PNG, TIFF, etc.) además de sus formatos nativos de proyecto (.psd, .xcf, .ai).</p>
+<p>Exportar</p>
+<p>Exportar es el proceso de guardar la imagen en un formato final y optimizado, listo para ser usado en la web. A diferencia de ”Guardar como”, que normalmente se usa para el formato de proyecto con capas, la opción “Exportar” aplana la imagen y ofrece controles específicos para la web. Al exportar, es crucial seleccionar el formato adecuado (JPEG, PNG, WebP, SVG) y ajustar las opciones de compresión para equilibrar calidad y tamaño del archivo.</p>
+<h1 id="parte7">7. Optimización de imágenes para la web</h1>
+<p>La optimización de imágenes es el proceso de reducir su tamaño de archivo tanto como sea posible, sin sacrificar la calidad visual, para mejorar la velocidad de carga de una página web. Es un paso fundamental para ofrecer una buena experiencia de usuario y mejorar el posicionamiento en buscadores (SEO).</p>
+<p>Técnicas clave de optimización</p>
+<p>1. Elegir el formato correcto</p>
+<p>Como se vio en secciones anteriores, la elección del formato es el primer paso.</p>
+<p>JPEG/WebP: Para fotografías.</p>
+<p>PNG: Para gráficos con transparencia.</p>
+<p>SVG: Para logotipos e iconos.</p>
+<p>AVIF/WebP: Como alternativas modernas para una compresión superior.</p>
+<p>2. Compresión adecuada</p>
+<p>Aplica el nivel de compresión correcto (ver Sección 5). Para los JPEG, una calidad entre 75-85 % suele ser suficiente. Herramientas online como Squoosh o TinyPNG son excelentes para visualizar y aplicar la compresión.</p>
+<p>3. imágenes Responsivas (Responsive Images)</p>
+<p>Imagina que tienes que enviar un paquete pequeño, del tamaño de una caja de zapatos. ¿Usarías un camión de mudanzas para transportarlo? Sería un desperdicio de combustible, espacio y tiempo. En la web pasa exactamente lo mismo. Cuando un usuario visita tu página desde un móvil, su pantalla es pequeña. Si le envías una imagen gigante de 4000 píxeles de ancho, estás cometiendo el mismo error que usar el camión para la caja de zapatos. El navegador del móvil tiene que:</p>
+<p>1. Descargar un archivo enorme: Esto consume muchos datos móviles del usuario y hace que la página tarde mucho en cargar.</p>
+<p>2. Hacer un trabajo extra: Después de descargarla, tiene que reducir esa imagen gigante para que quepa en la pantalla pequeña.</p>
+<p>El resultado es una mala experiencia de usuario (UX) y una penalización en el SEO, ya que Google valora la velocidad de carga. Las imágenes responsivas son la solución inteligente a este problema. En lugar de enviar una única imagen ”talla única”, le damos al navegador un menú de opciones y le dejamos elegir la más adecuada para cada situación. Para ello, usamos principalmente dos herramientas en HTML: el atributo srcset y la etiqueta &lt;picture&gt;.</p>
+<p>1. El Atributo srcset: La Misma Imagen, Diferentes Tamaños (Cambio de Resolución) Esta es la técnica más común y útil. La usamos cuando queremos mostrar la misma imagen, pero en diferentes tamaños para adaptarnos a la resolución de la pantalla. Para que funcione, necesitamos dos atributos: srcset y sizes.</p>
+<p>srcset (Source Set): Aquí es donde le damos al navegador el ”menú”de imágenes. Le decimos: ”tengo esta imagen en tamaño pequeño, mediano y grande”. Se escribe así: nombre-del-archivo.jpg [ancho-real-en-píxeles]w. El descriptor w le dice al navegador el ancho real en píxeles del archivo de imagen.</p>
+<p>sizes: Este es el ”manual de instrucciones”. Aquí le decimos al navegador qué tamaño ocupará la imagen en nuestra página según el tamaño de la pantalla. Esto es crucial, porque una imagen puede ocupar el 100 % del ancho en un móvil, pero solo el 50 % en un ordenador. Se escribe con ”media queries”: (max-width: 600px) 100vw, 50vw.</p>
+<p>Ejemplo:</p>
+<p>&lt;img src=&quot;imagen-pequena.jpg&quot; srcset=&quot;imagen-pequena.jpg 480w, imagen-mediana.jpg 800w, imagen-grande.jpg 1200w&quot; sizes=&quot;(max-width: 600px) 100vw, (max-width: 900px) 70vw, 800px&quot; alt=&quot;Descripción de la imagen&quot;&gt;</p>
+<p>2. La Etiqueta &lt;picture&gt;: Diferentes imágenes para Diferentes Situaciones (Dirección de Arte) A veces, no basta con cambiar el tamaño de la imagen. Una foto panorámica espectacular en un ordenador puede verse fatal en un móvil, donde los detalles importantes se pierden. La dirección de arte consiste en mostrar una imagen completamente diferente (un recorte, una versión vertical, etc.) para adaptarse mejor al contexto. La etiqueta &lt;picture&gt; también es perfecta para servir formatos de imagen mo- dernos como WebP o AVIF, con un respaldo en JPG o PNG para los navegadores que no los soporten. Ejemplo:</p>
+<p>&lt;picture&gt; &lt;!-- 1. Opción preferida: Si el navegador soporta WebP, usará esta. --&gt; &lt;source srcset=&quot;imagen.webp&quot; type=&quot;image/webp&quot;&gt;</p>
+<p>&lt;!-- 2. Segunda opción: Si no soporta WebP pero sí AVIF, usará esta. --&gt; &lt;source srcset=&quot;imagen.avif&quot; type=&quot;image/avif&quot;&gt;</p>
+<p>&lt;!-- 3. Opción de respaldo (fallback): Si no soporta ninguna, usará JPG. --&gt; &lt;img src=&quot;imagen.jpg&quot; alt=&quot;Descripción de la imagen&quot;&gt; &lt;/picture&gt;</p>
+<p>4. Carga diferida (Lazy Loading)</p>
+<p>Esta técnica consiste en cargar las imágenes solo cuando están a punto de aparecer en la pantalla del usuario (por ejemplo, al hacer scroll). Esto mejora drásticamente el tiempo de carga inicial de la página. La forma más sencilla de implementarlo es con el atributo loading=&quot;lazy&quot;.</p>
+<p>&lt;img src=&quot;imagen-pesada.jpg&quot; loading=&quot;lazy&quot; alt=&quot;Imagen cargada de forma diferida&quot;&gt;</p>
+<p>https://www.w3schools.com/Tags/att_img_loading.asp</p>
+<p>5. Usar una Red de Distribución de Contenidos (CDN)</p>
+<p>Un CDN es una red de servidores distribuidos por todo el mundo. Alojar tus imágenes en un CDN hace que se sirvan desde el servidor más cercano al usuario, reduciendo la latencia y acelerando la entrega. Servicios como Cloudflare o Amazon CloudFront ofrecen esta funcionalidad.</p>
+<h1 id="parte8">8. Página de interés sobre imágenes en la web</h1>
+<p>Más información: https://web.dev/learn/images/welcome?hl=es-419</p>
+<p>Webs para descarga de imágenes:</p>
+<p>https://unsplash.com/</p>
+<p>https://deepdreamgenerator.com/</p>
+<p>https://freepik.com/</p>
+<p>https://pixabay.com/es/</p>
+<p>https://www.pexels.com/es-es/</p>
+<p>https://vecteezy.com/</p>
+<p>Webs para cambiar el formato de las imágenes:</p>
+<p>https://www.iloveimg.com/es</p>
+<p>http://tinypng.com/</p>
+<p>https://convertio.co/es/</p>
+<p>https://www.online-convert.com/es</p>
+<p>Webs sobre imágenes responsivas:</p>
+<p>https://web.dev/articles/responsive-images?hl=es-419</p>
+<p>https://developer.mozilla.org/es/docs/Web/HTML/Guides/Responsive_images</p>
+<p>https://www.w3schools.com/css/css_rwd_images.asp</p>
+<p>https://www.responsivebreakpoints.com/</p>
+<h1 id="parte9">9. Audio: formatos. Conversiones de formatos (ex- portar e importar).</h1>
+<p>El audio es un recurso multimedia cada vez más presente en la web, ya sea en forma de música de fondo, podcasts, efectos de sonido o narraciones. Al igual que con las imágenes, es fundamental conocer los formatos y cómo optimizarlos para su uso en línea.</p>
+<p>Características del audio digital</p>
+<p>Para entender cómo funciona el audio digital y cómo se optimiza, es importante conocer sus características fundamentales:</p>
+<p>Frecuencia de muestreo (Sample Rate): Es el número de ”muestras.o capturas de sonido que se toman por segundo para crear la versión digital. Se mide en Hercios (Hz) o Kilohercios (kHz). Una frecuencia más alta (ej. 44.1 kHz, calidad de CD) captura más detalle y ofrece mayor fidelidad, pero genera un archivo más grande.</p>
+<p>Profundidad de bits (Bit Depth): Determina el rango dinámico, es decir, la diferencia entre el sonido más suave y el más fuerte que se puede grabar. Se mide en bits. Una mayor profundidad (ej. 16 bits o 24 bits) permite más matices y menos ruido de fondo, a costa de un mayor tamaño de archivo.</p>
+<p>Tasa de bits (Bitrate): En los formatos de audio comprimido (como MP3 o AAC), la tasa de bits indica la cantidad de datos que se utilizan para representar un segundo de audio. Se mide en kilobits por segundo (kbps). Una tasa de bits más alta (ej. 192 kbps o 320 kbps) se traduce en mayor calidad y mayor tamaño de archivo.</p>
+<p>Canales: Se refiere al número de pistas de audio. Lo más común es Mono (un canal) o Estéreo (dos canales, izquierdo y derecho). Para la web, usar mono en lugar de estéreo puede reducir el tamaño del archivo a la mitad si no se necesita la separación espacial.</p>
+<p>Formatos de audio comunes</p>
+<p>Los formatos de audio se diferencian principalmente por el códec que utilizan para la compresión y el contenedor que los empaqueta.</p>
+<p>MP3 (MPEG-1 Audio Layer III): Es el formato de audio con pérdida más conocido y universalmente compatible. Ofrece un buen equilibrio entre tamaño de archivo y calidad, aunque ha sido superado en eficiencia por formatos más modernos.</p>
+<p>AAC (Advanced Audio Coding): Un formato de compresión con pérdida que generalmente ofrece mejor calidad de sonido que el MP3 con la misma tasa de bits (bitrate). Es el formato estándar para los dispositivos de Apple, YouTube y muchas plataformas de streaming.</p>
+<p>OGG Vorbis: Un formato de código abierto y libre de patentes que compite di- rectamente con MP3 y AAC. Ofrece una excelente calidad y es compatible con la mayoría de los navegadores modernos, excepto Safari en versiones más antiguas.</p>
+<p>WAV (Waveform Audio File Format): Es un formato sin compresión (o con compresión sin pérdida). Almacena el audio en su calidad original, lo que resulta en archivos de gran tamaño. Se utiliza principalmente para la edición de audio profesional, no para la distribución en la web.</p>
+<p>FLAC (Free Lossless Audio Codec): Un formato de compresión sin pérdida. Reduce el tamaño del archivo a la mitad de un WAV sin perder nada de calidad. Es popular entre audiófilos, pero no es ideal para streaming web debido a su peso.</p>
+<p>Conversión de formatos (Exportar e Importar)</p>
+<p>El proceso de conversión de audio es similar al de las imágenes. Normalmente se parte de un archivo de alta calidad (como un .wav) y se exporta a un formato comprimido y ligero para la web (como .mp3 o .ogg).</p>
+<p>Herramientas de conversión</p>
+<p>AVS Video Converter: Soporta una amplia gama de formatos de audio y vídeo. Permite ajustar parámetros como la tasa de bits, frecuencia de muestreo y canales durante la conversión.</p>
+<p>Audacity: Es el editor de audio gratuito y de código abierto más popular. Permite importar una gran variedad de formatos, editar el audio (cortar, aplicar efectos, etc.) y exportarlo al formato deseado, ajustando la calidad y el bitrate.</p>
+<p>FFmpeg: Una potentísima herramienta de línea de comandos para la conversión de archivos multimedia. Es ideal para automatizar la conversión de múltiples archivos.</p>
+<p>Convertio: Una herramienta en línea para convertir archivos multimedia entre diferentes formatos de manera rápida y sencilla.</p>
+<p>En el siguiente artículo se indica cómo convertir entre formatos de audio utilizando AVS Video Converter. ¿Cómo convertir entre formatos de audio?</p>
+<p>Integración de audio en HTML</p>
+<p>Para incrustar audio en una página web se utiliza la etiqueta &lt;audio&gt;.</p>
+<p>&lt;audio controls&gt; &lt;source src=&quot;mi_audio.mp3&quot; type=&quot;audio/mpeg&quot;&gt; &lt;source src=&quot;mi_audio.ogg&quot; type=&quot;audio/ogg&quot;&gt; Tu navegador no soporta el elemento de audio. &lt;/audio&gt;</p>
+<p>Atributos importantes:</p>
+<p>controls: Muestra los controles de reproducción estándar del navegador (play, pau- sa, volumen).</p>
+<p>autoplay: Inicia la reproducción automáticamente (no recomendado, ya que muchos navegadores lo bloquean).</p>
+<p>loop: Repite el audio indefinidamente.</p>
+<p>Se usan varias etiquetas &lt;source&gt; para ofrecer formatos alternativos y asegurar la máxima compatibilidad entre navegadores.</p>
+<p>Webs para descargar audio</p>
+<p>https://freesound.org/</p>
+<p>https://archive.org/details/audio</p>
+<p>https://freemusicarchive.org/home</p>
+<p>https://www.bensound.com/</p>
+<h1 id="parte10">10. vídeo: codificación de vídeo, conversiones de for- matos (exportar e importar).
+</h1>
+<p>El vídeo digital es un tipo de sistema de grabación de vídeo que funciona usando una representación digital de la señal de vídeo, en vez de una representación analógica. Toda la información que se transmite a través de Internet es digital, es decir, mediante cadenas de unos y ceros. Hay una serie de características de los archivos de vídeo que es importante tener en cuenta a la hora de realizar una optimización de cara a su uso en la Web. Estas características son:</p>
+<p>Duración del clip: tiempo que dura la reproducción de vídeo. Se presenta en el formato HH:MM:SS (Horas:Minutos:Segundos).</p>
+<p>Tamaño del clip: es el espacio que ocupa el vídeo en el dispositivo de almacena- miento. Se mide normalmente en MB.</p>
+<p>Tamaño de cada fotograma: es el tamaño en píxeles de cada fotograma dis- tinguiendo el ancho y el alto. De este tamaño se desprende otra característica, la Relación de aspecto, que es la comparación del ancho respecto al alto. Los valores habituales para la relación de aspecto son 4:3 (normal) y 16:9 (panorámico).</p>
+<p>Número de fotogramas por segundo (fps): es el número de imágenes estáticas que se suceden en un segundo y que al visionarse secuencialmente transmiten la sensación de movimiento.</p>
+<p>Códec: algoritmo de compresión/descompresión usado durante la generación del archivo.</p>
+<p>Estas características se encuentran señaladas en las propiedades de un archivo de video como se puede ver en la siguiente figura:</p>
+<p>Figura 4: Propiedades de un archivo de vídeo.</p>
+<p>Formatos de vídeo comunes</p>
+<p>En este apartado, haremos un resumen de las principales características de los formatos de vídeo más usados en la Web:</p>
+<p>Realvideo: es un formato de vídeo patentado por RealNetworks. Se utiliza sobre todo para difusión de vídeo por Internet. Para su visualización es necesario tener instalado el reproductor de RealPlayer. Realvideo se encuentra en el contenedor de RealMedia y su extensión de archivo puede ser .rv, .ram, .rm y .rmvb.</p>
+<p>Matroska: formato que permite hacer streaming online con gran calidad. Es un formato contenedor de código libre que permite almacenar un número ilimitado de archivos de vídeo, sonido, imágenes y subtítulos con posibilidad de bitrate variable tanto en audio como en vídeo.</p>
+<p>OGG: pensado para hacer streaming online de audio y de vídeo.</p>
+<p>MOV: es la extensión de los archivos del formato contenedor QuickTime el cual per- mite contener archivos de vídeo y audio de diferentes formatos, subtítulos, imágenes, dibujos, efectos e interactividad. Permite hacer streaming online.</p>
+<p>MPEG-4: ofrece una alta tasa de compresión con poca pérdida de calidad debido a su sistema de compresión consistente en eliminar aquello que el ser humano no es capaz de distinguir. Vale para hacer streaming y para descarga.</p>
+<p>Flashvídeo: Es un formato contenedor usado para entregar el vídeo a través de Internet usando Adobe Flash Player. FLV y FL4 son extensiones de archivo propias de este formato.</p>
+<p>WMV (Windows Media Video): es un formato de vídeo diseñado para las aplicaciones de streaming en Internet, como competidor de Realvideo. Normalmente se encuentra formando parte del formato contenedor ASF.</p>
+<p>WebM (Web Media): es un formato contenedor pensado para ser utilizado como formato multimedia estándar en el lenguaje HTML5. Emplea el códec VP8 en el vídeo y el Ogg Vorbis en el audio, ambos libres, logrando una excelente calidad con unos bitrates bajos.</p>
+<p>Recuerda que para que estos vídeos puedan reproducirse es necesario que tengamos instalados en nuestro equipo los mismos códecs que se emplearon en su codificación. Normalmente, cuando un usuario intenta reproducir un vídeo de una Web, su navega- dor detectará si falta algún complemento necesario para su reproducción y aparecerá un mensaje en la parte superior de la página solicitándole que lo instale. Cuando esto no ocurre habrá que recurrir a una descarga manual de los códecs necesarios y a su posterior instalación.</p>
+<p>Conversión de formatos (Exportar e Importar)</p>
+<p>El flujo de trabajo consiste en tomar un vídeo fuente de alta calidad (grabado con una cámara, por ejemplo) y convertirlo a formatos web optimizados, principalmente MP4 (con códec H.264) por su compatibilidad y, opcionalmente, WebM (con códec VP9) para una mayor optimización.</p>
+<p>Herramientas de conversión</p>
+<p>HandBrake: Una excelente herramienta gratuita y de código abierto, con una interfaz gráfica muy intuitiva para convertir vídeos. Tiene preajustes optimizados para la web.</p>
+<p>Freemake Video Converter: Una herramienta fácil de usar que soporta una amplia gama de formatos y ofrece opciones específicas para la web.</p>
+<p>AVS Video Converter: GratuitoSoporta una amplia gama de formatos de audio y vídeo. Permite ajustar parámetros como la tasa de bits, frecuencia de muestreo y canales durante la conversión.</p>
+<p>FFmpeg: Una potentísima herramienta de línea de comandos para la conversión de archivos multimedia. Es ideal para automatizar la conversión de múltiples archivos.</p>
+<p>Convertio: Una herramienta en línea para convertir archivos multimedia entre diferentes formatos de manera rápida y sencilla.</p>
+<p>Integración de vídeo en HTML</p>
+<p>Para incrustar vídeo se utiliza la etiqueta &lt;video&gt;, que es muy similar a la de audio.</p>
+<p>&lt;video controls width=&quot;640&quot; poster=&quot;poster.jpg&quot;&gt; &lt;source src=&quot;mi_video.mp4&quot; type=&quot;video/mp4&quot;&gt; &lt;source src=&quot;mi_video.webm&quot; type=&quot;video/webm&quot;&gt; Tu navegador no soporta el elemento de vídeo. &lt;/video&gt;</p>
+<p>Atributos importantes:</p>
+<p>controls: Muestra los controles de reproducción.</p>
+<p>width: Define el ancho del reproductor.</p>
+<p>poster: Muestra una imagen mientras el vídeo carga o antes de que el usuario le dé a play.</p>
+<p>autoplay: Inicia la reproducción automáticamente. Importante: solo funciona si se combina con el atributo muted.</p>
+<p>muted: Silencia el audio del vídeo.</p>
+<p>loop: Repite el vídeo al finalizar.</p>
+<h1 id="parte11">11. Página de interés sobre audio y video</h1>
+<p>https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_ content/HTML_video_and_audio</p>
+<p>Webs para descargar vídeos: https://archive.org/details/movies</p>
+<h1 id="parte12">12. Animaciones</h1>
+<p>Las animaciones en la web son una herramienta poderosa para mejorar la experiencia de usuario (UX), guiar la atención, proporcionar feedback visual y contar historias. Lejos de ser meros adornos, las animaciones bien ejecutadas pueden hacer que una interfaz se sienta más intuitiva y viva.</p>
+<p>Tipos de animaciones en la web</p>
+<p>Existen varias tecnologías para crear animaciones en la web, cada una con sus fortalezas y casos de uso.</p>
+<p>Animaciones con CSS</p>
+<p>Es la forma más común y eficiente de animar elementos HTML. Se basa en varios conceptos clave:</p>
+<p>Transformaciones (transform): Permiten modificar la apariencia y posición de un elemento en el espacio 2D o 3D sin afectar al flujo del documento. Las transfor- maciones más comunes son rotate (rotar), scale (escalar), translate (mover) y skew (inclinar). Son la base de la mayoría de las animaciones visuales.</p>
+<p>.elemento:hover { transform: rotate(15deg) scale(1.1); }</p>
+<p>https://www.eniun.com/transformaciones-css-rotar-torcer-escalar-desplazar/ https://www.w3schools.com/css/css3_2dtransforms.asp https://www.w3schools.com/css/css3_3dtransforms.asp</p>
+<p>Transiciones (transition): Permiten que un cambio en una propiedad CSS (como una transformación) ocurra de forma suave durante un período de tiempo, en lugar de instantáneamente. Son ideales para efectos simples como cambios de color o tamaño al pasar el ratón por encima (:hover).</p>
+<p>.boton { background-color: blue; transition: background-color 0.3s ease; } .boton:hover { background-color: darkblue; }</p>
+<p>https://www.eniun.com/transiciones-css-estilos-difrentes-entre-estados/ https://www.w3schools.com/css/css3_transitions.asp</p>
+<p>Animaciones con la propiedad animation y con @keyframes: Permiten crear secuencias de animación complejas y detalladas, definiendo pasos intermedios. Se controlan con la propiedad animation.</p>
+<p>@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } } .elemento { animation: fadeIn 2s linear; }</p>
+<p>https://www.eniun.com/animaciones-css-keyframes-propiedad-animation/ https://www.w3schools.com/css/css3_animations.asp</p>
+<p>Animaciones SVG</p>
+<p>Los gráficos vectoriales (SVG) son ideales para animar, ya que sus formas se pueden manipular mediante código. Se pueden animar con CSS (modificando sus propiedades como fill o stroke) o con JavaScript para efectos más complejos, como la animación de trazados (line-drawing).</p>
+<p>Animaciones con JavaScript</p>
+<p>JavaScript ofrece el máximo control sobre las animaciones, permitiendo crear efectos interactivos y complejos que no son posibles solo con CSS.</p>
+<p>Web Animations API: Una API moderna que permite controlar las animaciones (pausar, revertir, acelerar) desde JavaScript con un rendimiento similar al de CSS.</p>
+<p>Librerías de animación: Herramientas como GSAP (GreenSock Animation Platform) facilitan la creación de animaciones complejas y de alto rendimiento con una sintaxis sencilla. Lottie es otra librería popular que permite reproducir animaciones creadas en Adobe After Effects directamente en la web.</p>
+<p>Canvas: Para animaciones muy complejas, como juegos o visualizaciones de datos interactivas, se utiliza el elemento &lt;canvas&gt;, que proporciona un lienzo sobre el que se puede dibujar programáticamente con JavaScript.</p>
+<p>GIFs animados</p>
+<p>Aunque técnicamente son un formato de imagen, los GIFs se usan para mostrar ani- maciones cortas y en bucle. Sin embargo, no son una opción recomendada para la web moderna debido a su gran tamaño de archivo, su limitada paleta de 256 colores y la im- posibilidad de pausarlos. Para animaciones de este tipo, es mucho más eficiente usar un vídeo corto en formato MP4 o WebM con los atributos autoplay loop muted. Veamos algunos ejemplos de animaciones usando solo CSS:</p>
+<p>https://codepen.io/Wujek_Greg/pen/KRXYpg</p>
+<p>https://codepen.io/YusukeNakaya/full/YLPVER</p>
+<p>https://codepen.io/YusukeNakaya/pen/rJxevm</p>
+<p>https://codepen.io/miocene/pen/WJRXVg</p>
+<p>https://codepen.io/miocene/pen/NWRWQpX</p>
+<h1 id="parte13">PDF EXTENDS</h1>
+<a href="../extends/Unidad3.pdf">PDF unidad 3</a>
+			</div>
+		</div>
+	</div>
+	<a href="#parte1" class="back-to-top">↑</a>
+	<script src="../JavaScript/barra.js"></script>
+</body>
+
+</html>

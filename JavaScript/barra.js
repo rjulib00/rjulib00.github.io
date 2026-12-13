@@ -43,3 +43,22 @@ function loVeoTodo(apartado) {
 
 //para cada "update", comprobamos todos los elementos, eliminados el activo de todos y ponemos el actiov al que estamos viendo
 apartados.forEach(loVeoTodo);
+
+//====================================================================
+const musica = document.querySelector('#musica');
+const eventos = ['click', 'keydown', 'touchend'];
+
+function playEnCualquierLado(evento) {
+    // Si toco el propio play, este es el que manda
+    if (evento.target === musica) return;
+
+    musica.play().catch(err => console.warn('No se pudo reproducir:', err));
+}
+function quitarEvento() {
+    eventos.forEach(e => document.removeEventListener(e, playEnCualquierLado));
+}
+
+eventos.forEach(e => document.addEventListener(e, playEnCualquierLado));
+
+// En cuanto suene, quitamos el evento de "play en cualquierlado"
+musica.addEventListener('playing', quitarEvento, { once: true });

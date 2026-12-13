@@ -1,0 +1,92 @@
+/*.megacuadro{
+    height: 500px;
+    width: 500px;
+    display: grid;
+    grid-template-areas: 
+    ". cuadro1 ."
+    "cuadro2 . cuadro3"
+    ". cuadro4 .";
+
+    perspective: 500px;
+}
+.cuadro1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: cuadro1;
+    background: linear-gradient(0,black, red);
+    transform-origin: bottom;
+    transform: rotateX(-45deg);
+}
+.cuadro2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: cuadro2;
+    background: linear-gradient(270deg,black, blue);
+    transform-origin: right;
+    transform: rotateY(45deg);
+}
+.cuadro3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: cuadro3;
+    background: linear-gradient(90deg,black, orange);
+    transform-origin: left;
+    transform: rotateY(-45deg);
+}
+.cuadro4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: cuadro4;
+    background: linear-gradient(0,green, black);
+    transform-origin: top;
+    transform: rotateX(45deg);
+}
+*/
+
+.megacuadro {
+    width: 500px;
+    height: 500px;
+    perspective: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sala {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    transform-style: preserve-3d;
+}
+
+.sala div {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cuadro1 {
+    background: linear-gradient(black, red);
+    transform: rotateX(90deg) translateZ(100px);
+}
+
+.cuadro2 {
+    background: linear-gradient(90deg, black, blue);
+    transform: rotateY(-90deg) translateZ(100px);
+}
+
+.cuadro3 {
+    background: linear-gradient(-90deg, black, orange);
+    transform: rotateY(90deg) translateZ(100px);
+}
+
+.cuadro4 {
+    background: linear-gradient(green, black);
+    transform: rotateX(-90deg) translateZ(100px);
+}

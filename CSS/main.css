@@ -1,0 +1,155 @@
+/* Datos basicos en los contenedor principales de la pagina html */
+html{
+    scroll-behavior: smooth;
+}
+
+header{
+	background-color: #84240C;
+	color: #E7CFB4;
+	text-align: center;
+	align-content: center;
+	font-weight: bold;
+	font-size: clamp(1.2rem, 4vw, 3.6rem);
+	/* Clamp es un basciamente (tamaño minimo, usa siempre que puedas, no pases de) vw=un porcentage en funcion de la resolucion || rem es el tamaño en funcion del tamaño de letra del padre, es decir, si header es 15px y rem es 30, significa que es un 30% de los 15px de el padre, es decir, 5px; por alguna razon, usando medidas de px no funciona, y siempre estan en el tamaño del "padre" */
+	position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+	height: 75px;
+	z-index: 2000;
+}
+
+body{
+	padding-top: 75px; /* que mi header este "fuera" del body */
+	align-items: center;
+	background-image: url('../IMG/madera.avif');
+	background-size: auto;
+	padding-bottom: 75px; /* quiero que mi footer "este fuera del body, asi que cojo la altura del footer y la pongo como padding debajo del body*/
+}
+
+footer{
+	background-color: #84240C;
+	color: #E7CFB4;
+	text-align: right;
+	align-content: center;
+	font-weight: bold;
+	font-size: clamp(1.8rem, 4vw, 2.5rem);
+	position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+	height: 75px;
+
+	padding-right: clamp(1%, 4vw, 2.5%);
+    box-sizing: border-box; /* meterlo en una caja para que pueda separarlo unpoco, en funcion del tamaño de la pantalla, en una de 1440p si no se veria muy a la dewrecha de mas */
+}
+/* Clases e IDs de los cosos de la pagina */
+.contenedor {
+	/* https://css-tricks.com/an-auto-filling-css-grid-with-max-columns/ */
+	/* Cosas por defecto */
+    display: grid;
+	margin-top: 35px;
+	margin-bottom: 35px;
+	grid-template-columns: repeat(3, 1fr);
+	justify-items: center;
+	gap: 1rem;
+}
+
+@media (width < 1100px){
+	/* si la pantalla es menor de 1100px, cambiamos la cantidad maxima de columnas */
+	.contenedor {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (width < 620px){
+	/* lo mismo para una pantalla de menos de 620px */
+	.contenedor {
+		grid-template-columns: 1fr;
+	}
+}
+
+
+.contenedor .libro-contenedor {
+    position: relative;
+    width: clamp(200px, 25vw, 250px);
+    aspect-ratio: 250 / 300;
+    margin: 50px;
+    perspective: 1500px;
+}
+
+/* Estantería */
+.libro-contenedor::before {
+    content: "";
+    position: absolute;
+    bottom: -13.5%;
+    left: -20%;
+    width: 140%;
+    height: 20%;
+
+    background-image: url('../IMG/Shelf.avif');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    z-index: -1;
+    pointer-events: none;
+}
+/* Libro */
+.contenedor .libro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+
+    text-decoration: none;
+    color: goldenrod;
+    background-image: url('../IMG/librillo.avif');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-size: clamp(1.5rem, 2vw, 2.4rem);
+
+    transition: transform 0.5s;
+	transform-origin: right;
+}
+
+#solitario{
+    grid-column: 2;
+}
+
+
+@media (width < 620px){
+    #solitario{
+        grid-column: 1;
+    }
+}
+
+.contenedor .libro:hover {
+	transform: rotateY(35deg);
+}
+
+.back-to-top {
+	/* donde se coloca */
+    position: fixed;
+    bottom: 10%;
+    right: 3%;
+    z-index: 1000; /* pa que este siempre encima de to */
+	/* como se "escribe" la flecha */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	/*"tamaño de la caja*/
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 5px solid rgb(80, 80, 80); /* sin solid no se pinta */
+    background-color: gray;
+	/*le texto: la flecha*/
+    color: black;
+    font-size: 36px;
+    font-weight: bold;
+    text-decoration: none;
+}

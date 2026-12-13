@@ -1,0 +1,23 @@
+.barra{
+    width: 350px;
+    height: 20px;
+    background: whitesmoke;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.track{
+    width: 0%;
+    height: 100%;
+    background: darkcyan;
+    animation: rellenar 8s linear forwards;
+    border-radius: 9px;
+}
+
+@keyframes rellenar{
+    0%{
+        width: 0%;
+    }
+    100%{
+        width: 100%;
+    }
+}

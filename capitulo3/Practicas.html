@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="../CSS/capitulos.css">
+	<title>Capitulo 3</title>
+	
+</head>
+<body>
+	<div class="contenedor">
+		<div class="superior">
+			<div class="logo">
+				<a href="../index.html">
+					<img src="../IMG/logo.avif"/>
+				</a>
+			</div>
+			<div class="opciones">
+				<input type="checkbox" id="menu">
+				<label for="menu">☰</label>
+
+				<div class="enlaces">
+					<div id="opcion2"><a href="Video.html">Video</div>
+					<div id="opcion3"><a href="Capitulo3.html">Capitulo 3</a></div>
+					<div id="opcion4"><a href="Herramientas.html">Herramientas</a></div>
+				</div>
+			</div>
+		</div>
+		<div class="inferior">
+			<div class="marcador">
+				<div id="ancla0"><a href="#parte0">Reproductor</a></div>
+				<div id="ancla1"><a href="#parte1">Noria</a></div>
+				<div id="ancla2"><a href="#parte2">Pinguino</a></div>
+				<div id="ancla3"><a href="#parte3">Loading</a></div>
+				<div id="ancla4"><a href="#parte4">Cuadro</a></div>
+				<div id="ancla5"><a href="#parte5">Hover</a></div>
+				<div id="ancla6"><a href="#parte6">Efecto 3D</a></div>
+			</div>
+			<div class="texto" id="texto">
+				<h1 id="parte0">Reproductor de musica</h1>
+				<audio id="musica" controls="controls" autoplay loop>
+					<source src="../MUSICA/Mass Effect Andromeda Soundtrack - 18  Heleus.mp3" type="audio/mpeg">
+				</audio>
+
+				<h1 >Ejercicios de clase</h1>
+				<h1 id="parte1">Noria</h1>
+				<p>La noria se muestra como un GIF</p>
+				<img src="../VIDEO/Unidad 3/Noria.gif">
+				
+				<h1 id="parte2">Pinguino</h1>
+				<p>El pinguino se muestra como un WEBM</p>
+				<video controls width="35%" autoplay >
+					<source src="../VIDEO/Unidad 3/Pinguino.webm" type="video/webm">
+					No se puede cargar
+				</video>
+				<p>Tanto la Noria como el Pinguino, tiene version contraria (es decir la noria tiene webm y el pinguino GIF), pero he querido usar ambos para mezclar los conceptos</p>
+
+				<h1 id="parte3">Ejercicio 3 - Barra de carga</h1>
+				<p>El ejercicio 3 consistia en crear una barra de carga</p>
+				<iframe src="../ejercicios/unidad 3/ejercicio 3/index.html" width="400px" height="35px" style="border:none;"></iframe>
+
+				<h1 id="parte4">Ejercicio 4 - Cuadro moviendose</h1>
+				<p>El ejercicio 4 consistia en crear un cuadrado que se moviese por una zona</p>
+				<iframe src="../ejercicios/unidad 3/ejercicio 4/index.html" width="510px" height="525px" style="border:none;"></iframe>
+
+				<h1 id="parte5">Ejercicios 5 y 6 - Cuadro Hover que cambia</h1>
+				<p>El ejercicio 5 y 6 consistia en crear que con un hover cambiase, el ejercicio 6 se incluye por que era una modificacion sobre el ejericcio 5</p>
+				<iframe src="../ejercicios/unidad 3/ejercicio 6/index.html" width="350px" height="350px" style="border:none;"></iframe>
+
+				<h1 id="parte6">Ejercicio 7 - Efecto 3D</h1>
+				<p>El ejercicio 7 consistia en crear ena especie de ccubo, en el cual le faltan 2 caras y vemos como se "fuga" hacia el fondo</p>
+				<iframe src="../ejercicios/unidad 3/ejercicio 7/index.html" width="550px" height="550px" style="border:none;"></iframe>
+			</div>
+		</div>
+	</div>
+	<a href="#parte0" class="back-to-top">↑</a>
+	<script src="../JavaScript/barra.js"></script>
+</body>
+</html>

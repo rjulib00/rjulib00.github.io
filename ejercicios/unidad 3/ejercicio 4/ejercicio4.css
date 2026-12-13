@@ -1,0 +1,41 @@
+.plano{
+    width: 500px;
+    height: 500px;
+    background-color: whitesmoke;
+}
+.cuadro{
+    position: relative;
+    width: 75px;
+    height: 75px;
+    background-color: red;
+    animation: movimiento 5s linear infinite;
+}
+
+
+@keyframes movimiento{
+    0%{
+        background: red;
+        top: 0px;
+        left: 0px;
+    }
+    25%{
+        background: yellow;
+        top: 0px;
+        left: 425px;
+    }
+    50%{
+        background: blue;
+        top: 425px;
+        left: 425px;
+    }
+    75%{
+        background: green;
+        top: 425px;
+        left: 0px;
+    }
+    100%{
+        background: red;
+        top: 0px;
+        left: 0px;
+    }
+}

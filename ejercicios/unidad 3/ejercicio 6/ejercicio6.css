@@ -1,0 +1,39 @@
+.plano{
+    display: flex;
+    height: 300px;
+    width: 300px;
+    align-items: center;
+    justify-content: center;
+    background: whitesmoke;
+}
+.bloque{
+    height: 200px;
+    width: 200px;
+}
+.fondo1{
+    position: absolute;
+    background: linear-gradient(45deg, red, darkcyan);
+    height: 200px;
+    width: 200px;
+    top: 50px;
+    left: 50px;
+    transition: opacity 2s ease-in-out;
+    z-index: 2;
+}
+.fondo2{
+    position: absolute;
+    background: linear-gradient(45deg, darkcyan, red);
+    height: 200px;
+    width: 200px;
+    top: 50px;
+    left: 50px;
+    z-index: 1;
+}
+
+.bloque:hover .fondo1{
+    opacity: 0;
+}
+
+.bloque:hover .fondo2{
+    opacity: 1;
+}
